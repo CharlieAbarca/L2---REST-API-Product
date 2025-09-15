@@ -1,0 +1,31 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "swagger": "^0.0.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "name": "l2---rest-api-product",
+  "version": "1.0.0",
+  "description": "Tarea Bases de Datos II - API REST Products Ferretería",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CharlieAbarca/L2---REST-API-Product.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/CharlieAbarca/L2---REST-API-Product/issues"
+  },
+  "homepage": "https://github.com/CharlieAbarca/L2---REST-API-Product#readme"
+}
